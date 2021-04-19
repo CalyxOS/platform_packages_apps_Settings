@@ -107,6 +107,7 @@ import com.android.settings.security.screenlock.PatternVisiblePreferenceControll
 import com.android.settings.security.screenlock.PinPrivacyPreferenceController;
 import com.android.settings.security.screenlock.PinScramblePreferenceController;
 import com.android.settings.security.screenlock.PowerButtonInstantLockPreferenceController;
+import com.android.settings.security.screenlock.StatusBarPreferenceController;
 import com.android.settingslib.RestrictedPreference;
 import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.widget.FooterPreference;
@@ -218,6 +219,8 @@ public class ChooseLockGeneric extends SettingsActivity {
         private PinPrivacyPreferenceController mPinPrivacyPreferenceController;
         @Nullable
         private PinScramblePreferenceController mPinScramblePreferenceController;
+        @Nullable
+        private StatusBarPreferenceController mStatusBarPreferenceController;
         @Nullable
         private PowerButtonInstantLockPreferenceController
                 mPowerButtonInstantLockPreferenceController;
@@ -816,6 +819,8 @@ public class ChooseLockGeneric extends SettingsActivity {
                     getContext(), mUserId, mLockPatternUtils);
             mPinScramblePreferenceController = new PinScramblePreferenceController(
                     getContext(), mUserId, mLockPatternUtils));
+            mStatusBarPreferenceController = new StatusBarPreferenceController(
+                    getContext(), mUserId, mLockPatternUtils));
             mPowerButtonInstantLockPreferenceController =
                     new PowerButtonInstantLockPreferenceController(
                             getContext(), mUserId, mLockPatternUtils);
@@ -827,6 +832,7 @@ public class ChooseLockGeneric extends SettingsActivity {
             mUnlockSettingsControllers.add(mPatternVisiblePreferenceController);
             mUnlockSettingsControllers.add(mPinPrivacyPreferenceController);
             mUnlockSettingsControllers.add(mPinScramblePreferenceController);
+            mUnlockSettingsControllers.add(mStatusBarPreferenceController);
             mUnlockSettingsControllers.add(mPowerButtonInstantLockPreferenceController);
             mUnlockSettingsControllers.add(mLockAfterTimeoutPreferenceController);
             mUnlockSettingsControllers.add(mAutoPinConfirmPreferenceController);
@@ -1271,6 +1277,12 @@ public class ChooseLockGeneric extends SettingsActivity {
                     addOnboardingAction(((TwoStatePreference) preference).isChecked()
                             ? OnboardingAction.ACTION_PIN_SCRAMBLE_ON_VALUE
                             : OnboardingAction.ACTION_PIN_SCRAMBLE_OFF_VALUE);
+                    return;
+                } else if (mStatusBarPreferenceController != null
+                        && key.equals(mStatusBarPreferenceController.getPreferenceKey())) {
+                    addOnboardingAction(((TwoStatePreference) preference).isChecked()
+                            ? OnboardingAction.ACTION_QS_TILES_TOGGLEABLE_ON_LOCK_SCREEN_ON_VALUE
+                            : OnboardingAction.ACTION_QS_TILES_TOGGLEABLE_ON_LOCK_SCREEN_OFF_VALUE);
                     return;
                 } else if (mPowerButtonInstantLockPreferenceController != null
                         && key.equals(
