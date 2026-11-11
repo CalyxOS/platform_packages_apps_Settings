@@ -82,4 +82,10 @@
     <string name="maximum_failed_passwords_for_wipe_summary_5_attempts">قۇلۇپ ئېچىش 5 قېتىم مەغلۇپ بولسا بارلىق سانلىق مەلۇمات ئۆچۈرۈلىدۇ</string>
     <string name="maximum_failed_passwords_for_wipe_summary_10_attempts">قۇلۇپ ئېچىشنى سىناش 10 قېتىم مەغلۇپ بولسا بارلىق سانلىق مەلۇمات ئۆچۈرۈلىدۇ</string>
     <string name="maximum_failed_passwords_for_wipe_summary"><xliff:g id="failed_passwords_description">%1$s</xliff:g></string>
+    <string name="camera_timeout_title">كامېرا مۆھلىتى</string>
+    <string name="camera_timeout_description">ئەگەر ئىشلىتىلمىسە كامېرا زىيارىتى %1$s دىن كېيىن تاقىلىدۇ</string>
+    <string name="camera_timeout_description2">كامېرا زىيارىتى ئۆزلۈكىدىن تاقالمايدۇ</string>
+    <string name="mic_timeout_title">مىكروفون مۆھلىتى</string>
+    <string name="mic_timeout_description">ئەگەر ئىشلىتىلمىسە مىكروفون زىيارىتى %1$s دىن كېيىن تاقىلىدۇ</string>
+    <string name="mic_timeout_description2">مىكروفون زىيارىتى ئۆزلۈكىدىن تاقالمايدۇ</string>
 </resources>
