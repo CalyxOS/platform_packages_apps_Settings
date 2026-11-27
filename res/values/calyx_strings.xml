@@ -165,4 +165,10 @@
     <!-- Describes the mic timeout [CHAR LIMIT=NONE] -->
     <string name="mic_timeout_description">Microphone access will turn off after %1$s if not in use</string>
     <string name="mic_timeout_description2">Microphone access will not turn off automatically</string>
+
+    <!-- Label for the location timeout list [CHAR LIMIT=40] -->
+    <string name="location_timeout_title">Location timeout</string>
+    <!-- Describes the location timeout [CHAR LIMIT=NONE] -->
+    <string name="location_timeout_description">Location will turn off after %1$s if not in use</string>
+    <string name="location_timeout_description2">Location will not turn off automatically</string>
 </resources>

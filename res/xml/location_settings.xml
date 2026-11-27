@@ -50,6 +50,15 @@
         android:summary="@string/assisted_gps_summary"
         settings:controller="com.android.settings.location.AgpsPreferenceController"/>
 
+    <!-- Location timeout -->
+    <ListPreference
+        android:key="location_timeout"
+        android:title="@string/location_timeout_title"
+        android:summary="@string/summary_placeholder"
+        android:entries="@array/timeout_entries"
+        android:entryValues="@array/timeout_values"
+        settings:controller="com.android.settings.location.LocationTimeoutPreferenceController"/>
+
     <com.android.settingslib.widget.UntitledPreferenceCategory
         android:key="location_advanced_settings">
 
