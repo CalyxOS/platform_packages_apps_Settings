@@ -104,6 +104,9 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
                     setTheme(R.style.SettingsPreferenceTheme_SetupWizard);
                 }
                 ThemeHelper.trySetSuwTheme(this);
+                if (SettingsThemeHelper.isExpressiveTheme(this)) {
+                    getTheme().applyStyle(R.style.ThemeOverlay_Settings_SetupWizard, true);
+                }
             }
         }
         super.onCreate(savedInstanceState);

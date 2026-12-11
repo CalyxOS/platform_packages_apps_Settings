@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Calyx Institute
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <style name="ThemeOverlay.Settings.SetupWizard" parent="">
+        <item name="preferenceCategoryTitleTextColor">?attr/colorOnSurfaceVariant</item>
+        <item name="expressiveSwitchStyle">@style/Settings.SetupWizard.Switch</item>
+        <item name="sudFooterBackgroundColor">?android:attr/colorBackground</item>
+    </style>
+
+    <style name="Settings.SetupWizard.Switch" parent="SettingslibSwitchStyle.Expressive">
+        <item name="trackTint">@color/setup_switch_track</item>
+    </style>
+</resources>
