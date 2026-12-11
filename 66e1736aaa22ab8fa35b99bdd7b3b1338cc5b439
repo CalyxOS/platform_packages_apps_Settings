@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "23fb19f6_f61fea1f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000235
+      },
+      "writtenOn": "2026-12-11T14:23:18Z",
+      "side": 1,
+      "message": "Should also be sent to Lineage and maybe AOSP",
+      "revId": "66e1736aaa22ab8fa35b99bdd7b3b1338cc5b439",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
