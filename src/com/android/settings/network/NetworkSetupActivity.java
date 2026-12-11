@@ -32,6 +32,7 @@ import com.android.settings.wifi.savedaccesspoints2.SavedAccessPointsWifiSetting
 import com.android.settingslib.widget.SettingsThemeHelper;
 
 import com.google.android.setupcompat.partnerconfig.PartnerConfigHelper;
+import com.google.android.setupcompat.util.WizardManagerHelper;
 import com.google.android.setupdesign.util.ThemeHelper;
 
 public class NetworkSetupActivity extends SettingsActivity implements ButtonBarHandler {
@@ -48,6 +49,10 @@ public class NetworkSetupActivity extends SettingsActivity implements ButtonBarH
         if (ThemeHelper.shouldApplyGlifExpressiveStyle(getApplicationContext())
                 && !PartnerConfigHelper.isGlifExpressiveEnabled(this)) {
             ThemeHelper.trySetSuwTheme(this);
+        }
+        if (WizardManagerHelper.isAnySetupWizard(getIntent())
+                && SettingsThemeHelper.isExpressiveTheme(this)) {
+            getTheme().applyStyle(R.style.ThemeOverlay_Settings_SetupWizard, true);
         }
         super.onCreate(savedInstanceState);
     }
